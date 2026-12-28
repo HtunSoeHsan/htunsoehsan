@@ -11,7 +11,7 @@ I build and ship production web applications end-to-end—from **React & Next.js
 
 ### Highlights
 
-- **3+ years in production** shipping enterprise consoles, modular backend APIs, and fine-grained RBAC systems at Brainwave Data Co., Ltd.
+- **4 years in production** shipping enterprise consoles, modular backend APIs, and fine-grained RBAC systems at Brainwave Data Co., Ltd.
 - **~65% cloud cost reduction** by moving workloads to self-hosted Docker, Dokploy, and Coolify stacks with automated backups and reverse-proxy TLS.
 - **Full-lifecycle ownership** — UI state, API contracts, database schema/query tuning, caching, CI/CD, and production operations.
 - Pursuing **M.C.Sc. (Knowledge Engineering)** at University of Information Technology (UIT).
